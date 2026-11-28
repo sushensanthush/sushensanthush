@@ -2,6 +2,10 @@
   <img src="whoami.png" alt="Sushen Santhush" width="100%" />
 </p>
 
+<p align="right">
+  <a href="https://mail.google.com/mail/?view=cm&to=sushensanthush02@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="24" /></a> <a href="https://www.linkedin.com/in/sushen-santhush-78a52b281"><img src="https://skillicons.dev/icons?i=linkedin" height="24" /></a>
+</p>
+
 <h3 align="center">Undergraduate Software Engineer | Birmingham City University, UK</h3>
 
 <p align="center">
@@ -20,27 +24,29 @@ Undergraduate Software Engineering student with hands-on experience designing an
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
       <h3>Languages</h3>
       <p>
         <img src="https://skillicons.dev/icons?i=java,kotlin,ts,js,go,python,php,cpp,html" height="38" />
       </p>
+      <img src="whoami.png" width="500" height="0" />
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
       <h3>Frameworks & Technologies</h3>
       <p>
         <img src="https://skillicons.dev/icons?i=react,nextjs,vite,nodejs,flutter,tailwind" height="38" />
       </p>
+      <img src="whoami.png" width="500" height="0" />
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
       <h3>Databases & Cloud</h3>
       <p>
         <img src="https://skillicons.dev/icons?i=mysql,postgresql,firebase,mongodb,sqlite,aws" height="38" />
       </p>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
       <h3>Tools & DevOps</h3>
       <p>
         <img src="https://skillicons.dev/icons?i=git,github,androidstudio,vscode,idea,opencv,docker,linux,postman" height="38" />
@@ -169,24 +175,12 @@ Undergraduate Software Engineering student with hands-on experience designing an
 
 ---
 
-## Current Focus
+## Current Focus & Curiosity
 
-- Backend engineering and distributed system design
-- Scalable, fault-tolerant, and maintainable software architectures
-- Clean, efficient, production-ready code
-
----
-
-## Contact
-
-<p>
-  <a href="mailto:sushensanthush02@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="35"/>
-  </a>
-  <a href="https://www.linkedin.com/in/sushen-santhush-78a52b281">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="35"/>
-  </a>
-</p>
+- **Backend & Distributed Systems:** Designing scalable, fault-tolerant APIs, real-time WebSocket relays, and maintainable architectures.
+- **Security & Cryptography:** Experimenting with client-side encryption, key derivation, and zero-knowledge privacy patterns.
+- **Browser Internals & Tooling:** Reverse-engineering web media streams, building lightweight extensions, and crafting zero-dependency CLI utilities.
+- **Curiosity-Driven Building:** Coding experimental side projects purely out of curiosity to explore how systems work under the hood.
 
 ---
 
