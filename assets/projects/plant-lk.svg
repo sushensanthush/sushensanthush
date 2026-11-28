@@ -1,0 +1,45 @@
+<svg width="440" height="175" viewBox="0 0 440 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-plant-lk" x1="0" y1="0" x2="440" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="glow-plant-lk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4ade80" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur-plant-lk" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="436" height="171" rx="14" fill="url(#bg-plant-lk)" stroke="#30363d" stroke-width="1.2"/>
+
+  <rect x="2" y="2" width="436" height="171" rx="14" fill="none" stroke="url(#glow-plant-lk)" stroke-width="2.2"
+        stroke-dasharray="180 1030" stroke-linecap="round" filter="url(#blur-plant-lk)">
+    <animate attributeName="stroke-dashoffset" from="1210" to="0" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <line x1="24" y1="2.5" x2="160" y2="2.5" stroke="#4ade80" stroke-width="1.5" stroke-opacity="0.6" stroke-linecap="round"/>
+
+  <rect x="20" y="18" width="135" height="20" rx="10" fill="#4ade80" fill-opacity="0.12" stroke="#4ade80" stroke-opacity="0.35" stroke-width="0.8"/>
+  <text x="87.5" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#4ade80" text-anchor="middle" letter-spacing="0.8">MOBILE COMMERCE</text>
+
+  <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f0f6fc" letter-spacing="-0.2">Plant.LK Commerce</text>
+
+  <foreignObject x="20" y="74" width="400" height="58">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12.5px; line-height: 1.45; color: #8b949e; user-select: none;">
+      Location-aware mobile commerce platform connecting plant nurseries with buyers via real-time sync.
+    </div>
+  </foreignObject>
+
+  <line x1="20" y1="138" x2="420" y2="138" stroke="#21262d" stroke-width="1"/>
+
+  <circle cx="25" cy="154" r="3" fill="#4ade80"/>
+  <text x="35" y="158" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#c9d1d9">Java • Firebase • Google Maps API</text>
+</svg>
