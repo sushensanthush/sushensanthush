@@ -67,7 +67,9 @@ Undergraduate Software Engineering student with hands-on experience designing an
         <a href="https://github.com/sushensanthush/TimerVault"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=flat&logo=github" /></a>
       </p>
       <p>Disguised privacy vault for photos, videos, and documents hidden behind a fully working timer and stopwatch interface with biometric authentication.</p>
-      <p><strong>Tech Stack:</strong> React Native, Expo, Kotlin, Python</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=react,kotlin,python,androidstudio" height="24" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>HUSH Chat</h3>
@@ -75,7 +77,9 @@ Undergraduate Software Engineering student with hands-on experience designing an
         <a href="https://github.com/sushensanthush/HUSH_CHAT_APP"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=flat&logo=github" /></a>
       </p>
       <p>Live-only end-to-end encrypted messaging platform utilizing PBKDF2 key derivation and AES-256-GCM encryption with zero server-side message persistence.</p>
-      <p><strong>Tech Stack:</strong> Node.js, WebSockets, Neon PostgreSQL, Web Crypto API</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=nodejs,ts,postgresql" height="24" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -85,7 +89,9 @@ Undergraduate Software Engineering student with hands-on experience designing an
         <a href="https://github.com/sushensanthush"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=flat&logo=github" /></a>
       </p>
       <p>Full-stack retail platform featuring Firebase authentication, COD and bank-slip verification workflows, public order tracking, and a seller admin dashboard.</p>
-      <p><strong>Tech Stack:</strong> Next.js, TypeScript, Neon PostgreSQL, Drizzle ORM, Firebase</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=nextjs,ts,postgresql,firebase,tailwind" height="24" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>ClipVault</h3>
@@ -93,7 +99,9 @@ Undergraduate Software Engineering student with hands-on experience designing an
         <a href="https://github.com/sushensanthush/ClipValut"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=flat&logo=github" /></a>
       </p>
       <p>Chrome Manifest V3 extension engineered to resolve, remux DASH streams, and download high-definition media from Instagram and TikTok.</p>
-      <p><strong>Tech Stack:</strong> JavaScript, Chrome Extension APIs (Manifest V3), HTML, CSS</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=js,html,css" height="24" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -104,7 +112,9 @@ Undergraduate Software Engineering student with hands-on experience designing an
         <a href="https://github.com/sushensanthush/WA_Status_Pro_Firefox"><img src="https://img.shields.io/badge/GitHub-Firefox_Repo-181717?style=flat&logo=github" /></a>
       </p>
       <p>Lightweight cross-browser extension for Chrome and Firefox enabling single-click downloads of WhatsApp Web status images and videos in original quality.</p>
-      <p><strong>Tech Stack:</strong> JavaScript, WebExtensions API</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=js,html,css" height="24" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>Encrypter 1.0.0</h3>
@@ -112,7 +122,9 @@ Undergraduate Software Engineering student with hands-on experience designing an
         <a href="https://github.com/sushensanthush"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=flat&logo=github" /></a>
       </p>
       <p>Zero-knowledge client-side text encryption utility built for private communication with zero servers, databases, tracking, or logs.</p>
-      <p><strong>Tech Stack:</strong> JavaScript, HTML, CSS</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=js,html,css" height="24" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -123,7 +135,9 @@ Undergraduate Software Engineering student with hands-on experience designing an
         <a href="https://github.com/sushensanthush/sinhala-slugify"><img src="https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github" /></a>
       </p>
       <p>Published NPM package that converts Sinhala Unicode text into clean, SEO-friendly URL slugs via a custom phonetic transliteration engine.</p>
-      <p><strong>Tech Stack:</strong> JavaScript, Node.js</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=js,nodejs,npm" height="24" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>Vibe Check</h3>
@@ -132,7 +146,9 @@ Undergraduate Software Engineering student with hands-on experience designing an
         <a href="https://github.com/sushensanthush/vibe-check"><img src="https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github" /></a>
       </p>
       <p>Zero-dependency real-time network latency monitoring and connection quality analysis utility designed for continuous diagnostics.</p>
-      <p><strong>Tech Stack:</strong> TypeScript, Node.js, Vite</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=ts,nodejs,vite,npm" height="24" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -142,7 +158,9 @@ Undergraduate Software Engineering student with hands-on experience designing an
         <a href="https://github.com/sushensanthush"><img src="https://img.shields.io/badge/GitHub-Private-6e7681?style=flat&logo=github" /></a>
       </p>
       <p>Desktop video analysis utility providing frame-accurate scrubbing and lossless still-frame extraction.</p>
-      <p><strong>Tech Stack:</strong> Python, OpenCV, CustomTkinter</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python,opencv" height="24" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>Habito</h3>
@@ -150,7 +168,9 @@ Undergraduate Software Engineering student with hands-on experience designing an
         <a href="https://github.com/sushensanthush/habito"><img src="https://img.shields.io/badge/GitHub-Private-6e7681?style=flat&logo=github" /></a>
       </p>
       <p>Structured productivity platform combining habit tracking, long-term goal planning, and markdown note-taking with progress analytics.</p>
-      <p><strong>Tech Stack:</strong> TypeScript</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=ts,react,tailwind" height="24" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -160,7 +180,9 @@ Undergraduate Software Engineering student with hands-on experience designing an
         <a href="https://github.com/sushensanthush/sayit"><img src="https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github" /></a>
       </p>
       <p>Native Android English–Sinhala dictionary featuring audio pronunciation, instant translation, and predictive search.</p>
-      <p><strong>Tech Stack:</strong> Java, Android SDK, REST APIs</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=java,androidstudio" height="24" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>M-Commerce Plant Platform</h3>
@@ -168,7 +190,9 @@ Undergraduate Software Engineering student with hands-on experience designing an
         <a href="https://github.com/sushensanthush"><img src="https://img.shields.io/badge/GitHub-Private-6e7681?style=flat&logo=github" /></a>
       </p>
       <p>Location-aware mobile commerce platform connecting plant nurseries with buyers using real-time inventory sync and geolocation.</p>
-      <p><strong>Tech Stack:</strong> Java, Firebase, Google Maps API</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=java,firebase,androidstudio,gcp" height="24" />
+      </p>
     </td>
   </tr>
 </table>
