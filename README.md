@@ -55,75 +55,114 @@ Undergraduate Software Engineering student with hands-on experience designing an
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush/TimerVault">
-        <img src="assets/projects/timervault.svg" width="100%" alt="TimerVault" />
-      </a>
+    <td width="50%" valign="top">
+      <h3>TimerVault</h3>
+      <p>
+        <a href="https://github.com/sushensanthush/TimerVault"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=flat&logo=github" /></a>
+      </p>
+      <p>Disguised privacy vault for photos, videos, and documents hidden behind a fully working timer and stopwatch interface with biometric authentication.</p>
+      <p><strong>Tech Stack:</strong> React Native, Expo, Kotlin, Python</p>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush/HUSH_CHAT_APP">
-        <img src="assets/projects/hush-chat.svg" width="100%" alt="HUSH Chat" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush">
-        <img src="assets/projects/ecommerce-platform.svg" width="100%" alt="Full-Stack E-Commerce Platform" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush/ClipValut">
-        <img src="assets/projects/clipvault.svg" width="100%" alt="ClipVault" />
-      </a>
+    <td width="50%" valign="top">
+      <h3>HUSH Chat</h3>
+      <p>
+        <a href="https://github.com/sushensanthush/HUSH_CHAT_APP"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=flat&logo=github" /></a>
+      </p>
+      <p>Live-only end-to-end encrypted messaging platform utilizing PBKDF2 key derivation and AES-256-GCM encryption with zero server-side message persistence.</p>
+      <p><strong>Tech Stack:</strong> Node.js, WebSockets, Neon PostgreSQL, Web Crypto API</p>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush/WA_Status_Pro_Chrome">
-        <img src="assets/projects/wa-status-pro.svg" width="100%" alt="WA Status Pro" />
-      </a>
+    <td width="50%" valign="top">
+      <h3>Full-Stack E-Commerce Platform</h3>
+      <p>
+        <a href="https://github.com/sushensanthush"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=flat&logo=github" /></a>
+      </p>
+      <p>Full-stack retail platform featuring Firebase authentication, COD and bank-slip verification workflows, public order tracking, and a seller admin dashboard.</p>
+      <p><strong>Tech Stack:</strong> Next.js, TypeScript, Neon PostgreSQL, Drizzle ORM, Firebase</p>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush">
-        <img src="assets/projects/encrypter.svg" width="100%" alt="Encrypter 1.0.0" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://www.npmjs.com/package/sinhala-slugify">
-        <img src="assets/projects/sinhala-slugify.svg" width="100%" alt="Sinhala Slugify" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://www.npmjs.com/package/@sushensanthush/vibe-check">
-        <img src="assets/projects/vibe-check.svg" width="100%" alt="Vibe Check" />
-      </a>
+    <td width="50%" valign="top">
+      <h3>ClipVault</h3>
+      <p>
+        <a href="https://github.com/sushensanthush/ClipValut"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=flat&logo=github" /></a>
+      </p>
+      <p>Chrome Manifest V3 extension engineered to resolve, remux DASH streams, and download high-definition media from Instagram and TikTok.</p>
+      <p><strong>Tech Stack:</strong> JavaScript, Chrome Extension APIs (Manifest V3), HTML, CSS</p>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush">
-        <img src="assets/projects/framesnap-pro.svg" width="100%" alt="FrameSnap Pro" />
-      </a>
+    <td width="50%" valign="top">
+      <h3>WA Status Pro</h3>
+      <p>
+        <a href="https://github.com/sushensanthush/WA_Status_Pro_Chrome"><img src="https://img.shields.io/badge/GitHub-Chrome_Repo-181717?style=flat&logo=github" /></a>
+        <a href="https://github.com/sushensanthush/WA_Status_Pro_Firefox"><img src="https://img.shields.io/badge/GitHub-Firefox_Repo-181717?style=flat&logo=github" /></a>
+      </p>
+      <p>Lightweight cross-browser extension for Chrome and Firefox enabling single-click downloads of WhatsApp Web status images and videos in original quality.</p>
+      <p><strong>Tech Stack:</strong> JavaScript, WebExtensions API</p>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush/habito">
-        <img src="assets/projects/habito.svg" width="100%" alt="Habito" />
-      </a>
+    <td width="50%" valign="top">
+      <h3>Encrypter 1.0.0</h3>
+      <p>
+        <a href="https://github.com/sushensanthush"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=flat&logo=github" /></a>
+      </p>
+      <p>Zero-knowledge client-side text encryption utility built for private communication with zero servers, databases, tracking, or logs.</p>
+      <p><strong>Tech Stack:</strong> JavaScript, HTML, CSS</p>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush/sayit">
-        <img src="assets/projects/sayit.svg" width="100%" alt="SayIt" />
-      </a>
+    <td width="50%" valign="top">
+      <h3>Sinhala Slugify</h3>
+      <p>
+        <a href="https://www.npmjs.com/package/sinhala-slugify"><img src="https://img.shields.io/badge/NPM-View_Package-CB3837?style=flat&logo=npm" /></a>
+        <a href="https://github.com/sushensanthush/sinhala-slugify"><img src="https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github" /></a>
+      </p>
+      <p>Published NPM package that converts Sinhala Unicode text into clean, SEO-friendly URL slugs via a custom phonetic transliteration engine.</p>
+      <p><strong>Tech Stack:</strong> JavaScript, Node.js</p>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush">
-        <img src="assets/projects/plant-lk.svg" width="100%" alt="Plant.LK Commerce" />
-      </a>
+    <td width="50%" valign="top">
+      <h3>Vibe Check</h3>
+      <p>
+        <a href="https://www.npmjs.com/package/@sushensanthush/vibe-check"><img src="https://img.shields.io/badge/NPM-View_Package-CB3837?style=flat&logo=npm" /></a>
+        <a href="https://github.com/sushensanthush/vibe-check"><img src="https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github" /></a>
+      </p>
+      <p>Zero-dependency real-time network latency monitoring and connection quality analysis utility designed for continuous diagnostics.</p>
+      <p><strong>Tech Stack:</strong> TypeScript, Node.js, Vite</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>FrameSnap Pro</h3>
+      <p>
+        <a href="https://github.com/sushensanthush"><img src="https://img.shields.io/badge/GitHub-Private-6e7681?style=flat&logo=github" /></a>
+      </p>
+      <p>Desktop video analysis utility providing frame-accurate scrubbing and lossless still-frame extraction.</p>
+      <p><strong>Tech Stack:</strong> Python, OpenCV, CustomTkinter</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Habito</h3>
+      <p>
+        <a href="https://github.com/sushensanthush/habito"><img src="https://img.shields.io/badge/GitHub-Private-6e7681?style=flat&logo=github" /></a>
+      </p>
+      <p>Structured productivity platform combining habit tracking, long-term goal planning, and markdown note-taking with progress analytics.</p>
+      <p><strong>Tech Stack:</strong> TypeScript</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>SayIt</h3>
+      <p>
+        <a href="https://github.com/sushensanthush/sayit"><img src="https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github" /></a>
+      </p>
+      <p>Native Android English–Sinhala dictionary featuring audio pronunciation, instant translation, and predictive search.</p>
+      <p><strong>Tech Stack:</strong> Java, Android SDK, REST APIs</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>M-Commerce Plant Platform</h3>
+      <p>
+        <a href="https://github.com/sushensanthush"><img src="https://img.shields.io/badge/GitHub-Private-6e7681?style=flat&logo=github" /></a>
+      </p>
+      <p>Location-aware mobile commerce platform connecting plant nurseries with buyers using real-time inventory sync and geolocation.</p>
+      <p><strong>Tech Stack:</strong> Java, Firebase, Google Maps API</p>
     </td>
   </tr>
 </table>
