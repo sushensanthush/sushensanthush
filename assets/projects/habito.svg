@@ -1,16 +1,18 @@
 <svg width="440" height="175" viewBox="0 0 440 175" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg-habito" x1="0" y1="0" x2="440" y2="175" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#161b22"/>
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
-    <linearGradient id="glow-habito" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#34d399" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    <linearGradient id="shine-habito" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A07CFE" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#A07CFE" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#FE8FB5" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#FFBE7B" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFBE7B" stop-opacity="0"/>
     </linearGradient>
-    <filter id="blur-habito" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
+    <filter id="glow-habito" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -18,28 +20,38 @@
     </filter>
   </defs>
 
-  <rect x="2" y="2" width="436" height="171" rx="14" fill="url(#bg-habito)" stroke="#30363d" stroke-width="1.2"/>
+  <!-- Base Card -->
+  <rect x="2" y="2" width="436" height="171" rx="14" fill="url(#bg-habito)" stroke="#1f2937" stroke-width="1.2"/>
 
-  <rect x="2" y="2" width="436" height="171" rx="14" fill="none" stroke="url(#glow-habito)" stroke-width="2.2"
-        stroke-dasharray="180 1030" stroke-linecap="round" filter="url(#blur-habito)">
-    <animate attributeName="stroke-dashoffset" from="1210" to="0" dur="4.5s" repeatCount="indefinite"/>
+  <!-- Magic UI Shine Border Beam -->
+  <rect x="2" y="2" width="436" height="171" rx="14" fill="none" stroke="url(#shine-habito)" stroke-width="2.2"
+        stroke-dasharray="260 950" stroke-linecap="round" filter="url(#glow-habito)">
+    <animate attributeName="stroke-dashoffset" from="1210" to="0" dur="4s" repeatCount="indefinite"/>
   </rect>
 
-  <line x1="24" y1="2.5" x2="160" y2="2.5" stroke="#34d399" stroke-width="1.5" stroke-opacity="0.6" stroke-linecap="round"/>
+  <!-- Left Category Pill -->
+  <rect x="20" y="18" width="132" height="20" rx="10" fill="#A07CFE" fill-opacity="0.12" stroke="#A07CFE" stroke-opacity="0.35" stroke-width="0.8"/>
+  <text x="86" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700" fill="#c4b5fd" text-anchor="middle" letter-spacing="0.8">PRODUCTIVITY</text>
 
-  <rect x="20" y="18" width="135" height="20" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.35" stroke-width="0.8"/>
-  <text x="87.5" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#34d399" text-anchor="middle" letter-spacing="0.8">PRODUCTIVITY</text>
+  <!-- Right Embedded Status Badge (Inside Card) -->
+  <rect x="292" y="18" width="128" height="20" rx="6" fill="#161b22" stroke="#8b949e" stroke-opacity="0.45" stroke-width="0.9"/>
+  <circle cx="303" cy="28" r="2.8" fill="#8b949e"/>
+  <text x="361" y="31" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.8" font-weight="600" fill="#8b949e" text-anchor="middle" letter-spacing="0.5">PRIVATE REPO</text>
 
-  <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f0f6fc" letter-spacing="-0.2">Habito</text>
+  <!-- Project Title -->
+  <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#f9fafb" letter-spacing="-0.2">Habito</text>
 
+  <!-- Description -->
   <foreignObject x="20" y="74" width="400" height="58">
-    <div xmlns="http://www.w3.org/1999/xhtml" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12.5px; line-height: 1.45; color: #8b949e; user-select: none;">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12.5px; line-height: 1.45; color: #9ca3af; user-select: none;">
       Structured productivity platform combining habit tracking, long-term goal planning, and analytics.
     </div>
   </foreignObject>
 
-  <line x1="20" y1="138" x2="420" y2="138" stroke="#21262d" stroke-width="1"/>
+  <!-- Divider -->
+  <line x1="20" y1="138" x2="420" y2="138" stroke="#1f2937" stroke-width="1"/>
 
-  <circle cx="25" cy="154" r="3" fill="#34d399"/>
-  <text x="35" y="158" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#c9d1d9">TypeScript • React • Analytics</text>
+  <!-- Tech Stack Footer -->
+  <circle cx="25" cy="154" r="3" fill="#FE8FB5"/>
+  <text x="35" y="158" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#d1d5db">TypeScript • React • Analytics</text>
 </svg>

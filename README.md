@@ -59,35 +59,23 @@ Undergraduate Software Engineering student with hands-on experience designing an
       <a href="https://github.com/sushensanthush/TimerVault">
         <img src="assets/projects/timervault.svg" width="100%" alt="TimerVault" />
       </a>
-      <p>
-        <a href="https://github.com/sushensanthush/TimerVault"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=for-the-badge&logo=github" /></a>
-      </p>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/sushensanthush/HUSH_CHAT_APP">
         <img src="assets/projects/hush-chat.svg" width="100%" alt="HUSH Chat" />
       </a>
-      <p>
-        <a href="https://github.com/sushensanthush/HUSH_CHAT_APP"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=for-the-badge&logo=github" /></a>
-      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush/zeeyz">
-        <img src="assets/projects/zeeyz.svg" width="100%" alt="Zeeyz E-Commerce" />
+      <a href="https://github.com/sushensanthush">
+        <img src="assets/projects/ecommerce-platform.svg" width="100%" alt="Full-Stack E-Commerce Platform" />
       </a>
-      <p>
-        <a href="https://github.com/sushensanthush/zeeyz"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=for-the-badge&logo=github" /></a>
-      </p>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/sushensanthush/ClipValut">
         <img src="assets/projects/clipvault.svg" width="100%" alt="ClipVault" />
       </a>
-      <p>
-        <a href="https://github.com/sushensanthush/ClipValut"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=for-the-badge&logo=github" /></a>
-      </p>
     </td>
   </tr>
   <tr>
@@ -95,38 +83,23 @@ Undergraduate Software Engineering student with hands-on experience designing an
       <a href="https://github.com/sushensanthush/WA_Status_Pro_Chrome">
         <img src="assets/projects/wa-status-pro.svg" width="100%" alt="WA Status Pro" />
       </a>
-      <p>
-        <a href="https://github.com/sushensanthush/WA_Status_Pro_Chrome"><img src="https://img.shields.io/badge/Chrome-Extension-181717?style=for-the-badge&logo=googlechrome" /></a>
-        <a href="https://github.com/sushensanthush/WA_Status_Pro_Firefox"><img src="https://img.shields.io/badge/Firefox-Add--on-181717?style=for-the-badge&logo=firefoxbrowser" /></a>
-      </p>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/sushensanthush">
         <img src="assets/projects/encrypter.svg" width="100%" alt="Encrypter 1.0.0" />
       </a>
-      <p>
-        <a href="https://github.com/sushensanthush"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=for-the-badge&logo=github" /></a>
-      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush/sinhala-slugify">
+      <a href="https://www.npmjs.com/package/sinhala-slugify">
         <img src="assets/projects/sinhala-slugify.svg" width="100%" alt="Sinhala Slugify" />
       </a>
-      <p>
-        <a href="https://www.npmjs.com/package/sinhala-slugify"><img src="https://img.shields.io/badge/NPM-View_Package-CB3837?style=flat&logo=npm" /></a>
-        <a href="https://github.com/sushensanthush/sinhala-slugify"><img src="https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github" /></a>
-      </p>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/sushensanthush/vibe-check">
+      <a href="https://www.npmjs.com/package/@sushensanthush/vibe-check">
         <img src="assets/projects/vibe-check.svg" width="100%" alt="Vibe Check" />
       </a>
-      <p>
-        <a href="https://www.npmjs.com/package/@sushensanthush/vibe-check"><img src="https://img.shields.io/badge/NPM-View_Package-CB3837?style=flat&logo=npm" /></a>
-        <a href="https://github.com/sushensanthush/vibe-check"><img src="https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github" /></a>
-      </p>
     </td>
   </tr>
   <tr>
@@ -134,17 +107,11 @@ Undergraduate Software Engineering student with hands-on experience designing an
       <a href="https://github.com/sushensanthush">
         <img src="assets/projects/framesnap-pro.svg" width="100%" alt="FrameSnap Pro" />
       </a>
-      <p>
-        <a href="https://github.com/sushensanthush"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=for-the-badge&logo=github" /></a>
-      </p>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/sushensanthush/habito">
         <img src="assets/projects/habito.svg" width="100%" alt="Habito" />
       </a>
-      <p>
-        <a href="https://github.com/sushensanthush/habito"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=for-the-badge&logo=github" /></a>
-      </p>
     </td>
   </tr>
   <tr>
@@ -152,17 +119,11 @@ Undergraduate Software Engineering student with hands-on experience designing an
       <a href="https://github.com/sushensanthush/sayit">
         <img src="assets/projects/sayit.svg" width="100%" alt="SayIt" />
       </a>
-      <p>
-        <a href="https://github.com/sushensanthush/sayit"><img src="https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github" /></a>
-      </p>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/sushensanthush">
         <img src="assets/projects/plant-lk.svg" width="100%" alt="Plant.LK Commerce" />
       </a>
-      <p>
-        <a href="https://github.com/sushensanthush"><img src="https://img.shields.io/badge/GitHub-Private_Repo-181717?style=for-the-badge&logo=github" /></a>
-      </p>
     </td>
   </tr>
 </table>
